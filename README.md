@@ -1,6 +1,6 @@
 # Switcher
 
-Window and app switching for NyxOS and [Omarchy](https://omarchy.org). Hold a key, tap
+Window and app switching for NyxOS. Hold a key, tap
 Tab to choose, let go to switch. It follows the desktop theme.
 
 ## Install
